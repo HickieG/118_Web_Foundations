@@ -15,3 +15,16 @@ debug_file_fixedcopy.js:7 Uncaught TypeError: Cannot set properties of null (set
     at HTMLButtonElement.showStatus (debug_file_fixedcopy.js:7:31)
 
 The solution may not be immediately visible, but there aren't many places to look in our js file. In the variable for "statusMessage", the querySelector is not properly setup to the html file's status message because it is spelled "statusMsg" instead of "statusMessage". By inputting the proper name and saving, the website's button works!
+
+## Instructor Comments
+
+### Quality Work
+
+- You identified three real issues across HTML, JavaScript linking, and DOM selection rather than relying on guesswork.
+- The browser console output helped you trace the failed event handler to the incorrect `#statusMsg` selector, which was an effective debugging approach.
+- Your repaired page successfully completes the intended interaction.
+
+### Suggested Improvements
+
+- Add the required 2–3 sentence reflection explaining how your problem-solving approach changed during this assignment.
+- In the final report, state how each fix was verified, including the corrected selector and the resulting status message.
